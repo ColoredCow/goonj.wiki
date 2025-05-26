@@ -3,23 +3,23 @@
    - Confirm your server meets [the latest CiviCRM system requirements, especially PHP and MySQL versions](https://docs.civicrm.org/installation/en/latest/requirements/)
 
 2. Backup Everything
-* Take upload folder backup
-* Database backup.
+   - Take upload folder backup
+   - Database backup.
 
 3. Note Customizations
-* If you’ve modified core CiviCRM or custom templates, export or document changes. [LINK](https://github.com/ColoredCow/goonj/blob/develop/docs/upgrading.md)
-* Backup civicrm.settings.php and any custom extensions.
+   - If you’ve modified core CiviCRM or custom templates, export or document changes. [LINK](https://github.com/ColoredCow/goonj/blob/develop/docs/upgrading.md)
+   - Backup civicrm.settings.php and any custom extensions.
 
 # Upgrade Steps
-4. Download the Latest CiviCRM
-* Get the latest version from the official site:
+   - Download the Latest CiviCRM
+   - Get the latest version from the official site:
 https://civicrm.org/download
 
 5. Update the plugin to our code base
 
 6. Disable all scheduled jobs.
-run this command to show all cron job and comment those out manually
-- cron tab -e
+   - Run this command to show all cron job and comment those out manually
+   - ```cron tab -e```
 
 # Run the database and extension upgrade
 
