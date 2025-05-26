@@ -11,9 +11,9 @@
    - Backup civicrm.settings.php and any custom extensions.
 
 # Upgrade Steps
-   - Download the Latest CiviCRM
+4. Download the Latest CiviCRM
    - Get the latest version from the official site:
-https://civicrm.org/download
+     https://civicrm.org/download
 
 5. Update the plugin to our code base
 
