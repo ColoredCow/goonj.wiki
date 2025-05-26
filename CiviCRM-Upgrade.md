@@ -26,6 +26,24 @@ wp-content/plugins/civicrm/
 
 ```Do not overwrite the folder. Always delete the old one first to prevent leftover files causing issues.```
 
-# Run the Upgrade Script
+# Run the database upgrade
 
-7. 
+7. Now that new files are in place, run:
+```cv upgrade:db```
+This will run the database schema upgrade process.
+
+8. Upgrade extensions
+To upgrade the database schemas for extensions (especially custom ones), run:
+```cv ext:upgrade-db```
+
+9. Clear Caches
+```cv flush```
+
+10. Test Your Site
+After upgrade, visit your CiviCRM dashboard and verify:
+
+* Contacts
+* Activities
+* Events
+* Contributions
+* Open all SearchKits and see the data
