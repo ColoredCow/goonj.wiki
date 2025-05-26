@@ -1,10 +1,9 @@
 # Pre-Upgrade Preparation
 1. Check Requirements
-* Confirm your server meets the latest CiviCRM system requirements, especially PHP and MySQL versions.
-* Make sure your WordPress version is also compatible.
+   - Confirm your server meets [the latest CiviCRM system requirements, especially PHP and MySQL versions](https://docs.civicrm.org/installation/en/latest/requirements/)
 
 2. Backup Everything
-* Full file backup of your WordPress site (including plugins and CiviCRM).
+* Take upload folder backup
 * Database backup.
 
 3. Note Customizations
@@ -16,15 +15,11 @@
 * Get the latest version from the official site:
 https://civicrm.org/download
 
-5. Replace the CiviCRM Plugin Folder
-Delete the old CiviCRM plugin files (Do not delete the CiviCRM database tables).
+5. Update the plugin to our code base
 
-Path: wp-content/plugins/civicrm/
-
-6. Extract the new CiviCRM files and upload the civicrm directory to the same path:
-wp-content/plugins/civicrm/
-
-```Do not overwrite the folder. Always delete the old one first to prevent leftover files causing issues.```
+6. Disable the all schedular jobs.
+run this command to show all cron job
+- cron tab -e
 
 # Run the database and extension upgrade
 
@@ -36,10 +31,14 @@ This will run the database schema upgrade process.
 To upgrade the database schemas for extensions (especially custom ones), run:
 ```cv ext:upgrade-db```
 
-9. Clear Caches
+9. After implementing 8th step go to the Administrator->Administrator console->system status.
+
+10. Clear Caches
 ```cv flush```
 
-10. Test Your Site
+11. enable the all schedular jobs.
+
+11. Test Your Site
 After upgrade, visit your CiviCRM dashboard and verify:
 
 * Contacts
