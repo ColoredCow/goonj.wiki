@@ -17,8 +17,8 @@ https://civicrm.org/download
 
 5. Update the plugin to our code base
 
-6. Disable the all schedular jobs.
-run this command to show all cron job
+6. Disable all scheduled jobs.
+run this command to show all cron job and comment those out manually
 - cron tab -e
 
 # Run the database and extension upgrade
@@ -36,7 +36,7 @@ To upgrade the database schemas for extensions (especially custom ones), run:
 10. Clear Caches
 ```cv flush```
 
-11. enable the all schedular jobs.
+11. Enable the all scheduler jobs that we have disabled on 6th point
 
 11. Test Your Site
 After upgrade, visit your CiviCRM dashboard and verify:
