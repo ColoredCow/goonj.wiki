@@ -26,7 +26,7 @@ wp-content/plugins/civicrm/
 
 ```Do not overwrite the folder. Always delete the old one first to prevent leftover files causing issues.```
 
-# Run the database upgrade
+# Run the database and extension upgrade
 
 7. Now that new files are in place, run:
 ```cv upgrade:db```
